@@ -1,0 +1,60 @@
+{
+    "candidate_name": "VIKRAM RAO",
+    "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Machine Learning",
+        "Statistics",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "M.Sc Data Science"
+    ],
+    "strengths": [
+        "Knowledge of statistical analysis",
+        "Knowledge of machine learning",
+        "Knowledge of predictive modeling"
+    ],
+    "gaps": [
+        "Total years of professional experience not explicitly stated with numeric duration",
+        "Exact dates of employment and education months are missing"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "R",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "Statistics",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "Pandas",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn."
+        }
+    ]
+}

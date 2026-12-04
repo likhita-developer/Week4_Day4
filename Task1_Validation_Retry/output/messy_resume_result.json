@@ -1,0 +1,43 @@
+{
+    "status": "success",
+    "attempts": 3,
+    "data": {
+        "candidate_name": "JOHN ANDERSON",
+        "skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "AWS"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Technology in Computer Science"
+        ],
+        "strengths": [
+            "Problem solving",
+            "teamwork",
+            "leadership"
+        ],
+        "gaps": [
+            "Stated years of experience (55 years) exceeds maximum valid limit of 50."
+        ],
+        "skill_evidence": [
+            {
+                "skill": "Python",
+                "evidence": "Listed under skills."
+            },
+            {
+                "skill": "Java",
+                "evidence": "Listed under skills."
+            },
+            {
+                "skill": "SQL",
+                "evidence": "Listed under skills."
+            },
+            {
+                "skill": "AWS",
+                "evidence": "Listed under skills."
+            }
+        ]
+    }
+}

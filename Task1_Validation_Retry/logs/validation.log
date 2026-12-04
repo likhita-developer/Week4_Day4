@@ -1,0 +1,182 @@
+2026-12-04 14:17:36,215 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:37,577 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:37,598 - INFO - messy_resume.txt | Attempt 1 | Prompt tokens: 214 | Output tokens: 119 | Total tokens: 333
+2026-12-04 14:17:37,601 - WARNING - messy_resume.txt | Attempt 1 | Validation error: 2 validation errors for ResumeData
+years_of_experience
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='55 years', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/float_parsing
+skill_evidence
+  Input should be a valid array [type=list_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/list_type
+2026-12-04 14:17:37,601 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:43,016 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:43,017 - INFO - messy_resume.txt | Attempt 2 | Prompt tokens: 443 | Output tokens: 184 | Total tokens: 627
+2026-12-04 14:17:43,018 - WARNING - messy_resume.txt | Attempt 2 | Validation error: 1 validation error for ResumeData
+skill_evidence
+  Input should be a valid array [type=list_type, input_value={'Python': 'Listed in ski...sted in skills section'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/list_type
+2026-12-04 14:17:43,018 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:44,225 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:44,227 - INFO - messy_resume.txt | Attempt 3 | Prompt tokens: 614 | Output tokens: 139 | Total tokens: 753
+2026-12-04 14:17:44,227 - INFO - messy_resume.txt | Attempt 3 | Validation successful
+2026-12-04 14:17:44,230 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:45,262 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:45,263 - INFO - empty_resume.txt | Attempt 1 | Prompt tokens: 161 | Output tokens: 67 | Total tokens: 228
+2026-12-04 14:17:45,264 - WARNING - empty_resume.txt | Attempt 1 | Validation error: 2 validation errors for ResumeData
+skills
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short
+skill_evidence
+  Input should be a valid array [type=list_type, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/list_type
+2026-12-04 14:17:45,264 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:48,386 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:48,387 - INFO - empty_resume.txt | Attempt 2 | Prompt tokens: 381 | Output tokens: 95 | Total tokens: 476
+2026-12-04 14:17:48,388 - WARNING - empty_resume.txt | Attempt 2 | Validation error: 1 validation error for ResumeData
+skill_evidence.0
+  Input should be an object [type=model_type, input_value='None', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/model_type
+2026-12-04 14:17:48,388 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:17:49,434 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:17:49,435 - INFO - empty_resume.txt | Attempt 3 | Prompt tokens: 543 | Output tokens: 114 | Total tokens: 657
+2026-12-04 14:17:49,436 - INFO - empty_resume.txt | Attempt 3 | Validation successful
+2026-12-04 14:22:49,965 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:22:51,107 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-04 14:22:51,108 - ERROR - messy_resume.txt | Attempt 1 | Processing error
+Traceback (most recent call last):
+  File "C:\Users\LIKHITA\OneDrive\Documents\Desktop\Deep Learning\Week4_Day4\Task1_Validation_Retry\resume_validator.py", line 198, in validate_resume
+    response = client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 6183, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 6024, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 4552, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2386, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2162, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2139, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-04 14:22:51,128 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:22:52,206 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:22:52,213 - INFO - messy_resume.txt | Attempt 2 | Prompt tokens: 291 | Output tokens: 162 | Total tokens: 453
+2026-12-04 14:22:52,213 - WARNING - messy_resume.txt | Attempt 2 | Validation error: 3 validation errors for ResumeData
+years_of_experience
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='55 years', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/float_parsing
+gaps
+  Input should be a valid array [type=list_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.14/v/list_type
+skill_evidence
+  Input should be a valid array [type=list_type, input_value={'Python': 'Listed under ...: 'Listed under Skills'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/list_type
+2026-12-04 14:22:52,214 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:22:53,458 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:22:53,465 - INFO - messy_resume.txt | Attempt 3 | Prompt tokens: 606 | Output tokens: 238 | Total tokens: 844
+2026-12-04 14:22:53,466 - INFO - messy_resume.txt | Attempt 3 | Validation successful
+2026-12-04 14:22:53,467 - WARNING - empty_resume.txt | Attempt 1 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:22:53,468 - INFO - empty_resume.txt | Attempt 1 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:22:53,468 - WARNING - empty_resume.txt | Attempt 2 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:22:53,468 - INFO - empty_resume.txt | Attempt 2 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:22:53,468 - WARNING - empty_resume.txt | Attempt 3 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:22:53,468 - INFO - empty_resume.txt | Attempt 3 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:22:53,468 - ERROR - empty_resume.txt | Failed after 3 attempts
+2026-12-04 14:32:30,242 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:32:31,374 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-04 14:32:31,387 - ERROR - messy_resume.txt | Attempt 1 | Processing error
+Traceback (most recent call last):
+  File "C:\Users\LIKHITA\OneDrive\Documents\Desktop\Deep Learning\Week4_Day4\Task1_Validation_Retry\resume_validator.py", line 198, in validate_resume
+    response = client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 6183, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 6024, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\models.py", line 4552, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2386, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2162, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\_api_client.py", line 2139, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\LIKHITA\AppData\Local\Programs\Python\Python312\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-04 14:32:31,393 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:32:32,221 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:32:32,232 - INFO - messy_resume.txt | Attempt 2 | Prompt tokens: 363 | Output tokens: 216 | Total tokens: 579
+2026-12-04 14:32:32,237 - WARNING - messy_resume.txt | Attempt 2 | Validation error: 1 validation error for ResumeData
+years_of_experience
+  Input should be less than or equal to 50 [type=less_than_equal, input_value=55, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal
+2026-12-04 14:32:32,237 - INFO - AFC is enabled with max remote calls: 10.
+2026-12-04 14:32:42,116 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 14:32:42,117 - INFO - messy_resume.txt | Attempt 3 | Prompt tokens: 554 | Output tokens: 240 | Total tokens: 794
+2026-12-04 14:32:42,118 - INFO - messy_resume.txt | Attempt 3 | Validation successful
+2026-12-04 14:32:42,120 - WARNING - empty_resume.txt | Attempt 1 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:32:42,120 - INFO - empty_resume.txt | Attempt 1 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:32:42,120 - WARNING - empty_resume.txt | Attempt 2 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:32:42,120 - INFO - empty_resume.txt | Attempt 2 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:32:42,121 - WARNING - empty_resume.txt | Attempt 3 | Validation error: Resume is empty. No information can be extracted.
+2026-12-04 14:32:42,121 - INFO - empty_resume.txt | Attempt 3 | Prompt tokens: 0 | Output tokens: 0 | Total tokens: 0
+2026-12-04 14:32:42,121 - ERROR - empty_resume.txt | Failed after 3 attempts

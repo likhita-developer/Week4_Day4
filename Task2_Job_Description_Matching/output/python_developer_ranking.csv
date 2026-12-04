@@ -1,0 +1,9 @@
+﻿rank,candidate_name,average_llm_score,keyword_score,score_difference,consistency_status
+1,JOHN SMITH,65.0,37.5,0.0,Consistent
+2,RAHUL KUMAR,36.5,25.0,3.0,Consistent
+3,PRIYA SHARMA,35.0,25.0,0.0,Consistent
+4,ANJALI REDDY,35.0,37.5,0.0,Consistent
+5,SNEHA PATEL,35.0,25.0,0.0,Consistent
+6,VIKRAM RAO,35.0,25.0,0.0,Consistent
+7,MEERA SHARMA,35.0,25.0,0.0,Consistent
+8,ARJUN KUMAR,15.0,12.5,0.0,Consistent

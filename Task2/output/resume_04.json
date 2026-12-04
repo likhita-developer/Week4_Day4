@@ -1,0 +1,49 @@
+{
+    "candidate_name": "ANJALI REDDY",
+    "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "Hibernate",
+        "REST API",
+        "Git"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "B.Tech Information Technology"
+    ],
+    "strengths": [
+        "Experience in backend development and database management",
+        "Experience with Java and related frameworks"
+    ],
+    "gaps": [
+        "Exact total years of professional experience not explicitly calculated or stated",
+        "Employment dates are for an internship rather than full-time professional roles"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Java",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        },
+        {
+            "skill": "Spring Boot",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        },
+        {
+            "skill": "Hibernate",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        },
+        {
+            "skill": "REST API",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        },
+        {
+            "skill": "Git",
+            "evidence": "Java, Spring Boot, SQL, Hibernate, REST API, Git."
+        }
+    ]
+}

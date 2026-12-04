@@ -1,0 +1,52 @@
+{
+    "candidate_name": "PRIYA SHARMA",
+    "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "Pandas",
+        "NumPy"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "Bachelor of Science Statistics 2023"
+    ],
+    "strengths": [
+        "Skilled in Python, SQL, Excel, Power BI, and data visualization"
+    ],
+    "gaps": [
+        "Exact total years of professional experience cannot be determined due to internship duration only providing start and end years without months"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Data Analyst skilled in Python, SQL, Excel, Power BI, and data visualization."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Data Analyst skilled in Python, SQL, Excel, Power BI, and data visualization."
+        },
+        {
+            "skill": "Excel",
+            "evidence": "Data Analyst skilled in Python, SQL, Excel, Power BI, and data visualization."
+        },
+        {
+            "skill": "Power BI",
+            "evidence": "Data Analyst skilled in Python, SQL, Excel, Power BI, and data visualization."
+        },
+        {
+            "skill": "Tableau",
+            "evidence": "Python, SQL, Excel, Power BI, Tableau, Pandas, NumPy."
+        },
+        {
+            "skill": "Pandas",
+            "evidence": "Python, SQL, Excel, Power BI, Tableau, Pandas, NumPy."
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Python, SQL, Excel, Power BI, Tableau, Pandas, NumPy."
+        }
+    ]
+}

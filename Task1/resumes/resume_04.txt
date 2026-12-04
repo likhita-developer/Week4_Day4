@@ -1,0 +1,28 @@
+ANJALI REDDY
+Java Developer
+
+Email: anjali@example.com
+
+PROFESSIONAL SUMMARY
+
+Java Developer with experience in backend development and database management.
+
+SKILLS
+
+Java, Spring Boot, SQL, Hibernate, REST API, Git.
+
+EDUCATION
+
+B.Tech Information Technology
+2021
+
+EXPERIENCE
+
+Software Developer Intern
+Digital Solutions
+2022 - 2023
+
+PROJECTS
+
+1. Banking Management System
+2. Employee Management Application

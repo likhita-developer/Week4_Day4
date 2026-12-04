@@ -1,0 +1,29 @@
+JOB TITLE: Data Analyst
+
+ROLE:
+We are looking for an entry-level Data Analyst.
+
+REQUIRED SKILLS:
+- Python
+- SQL
+- Excel
+- Pandas
+- NumPy
+- Data Visualization
+- Statistics
+- Data Cleaning
+- Data Analysis
+- Problem Solving
+
+RESPONSIBILITIES:
+- Collect and clean datasets.
+- Analyze data to identify patterns.
+- Create reports and visualizations.
+- Work with SQL databases.
+- Communicate analytical findings.
+
+EXPERIENCE:
+0–2 years.
+
+EDUCATION:
+Bachelor's degree in Computer Science, Statistics, Mathematics or related field.

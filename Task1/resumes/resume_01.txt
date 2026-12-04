@@ -1,0 +1,33 @@
+JOHN SMITH
+Python Developer
+
+Email: john@example.com
+Phone: 9000000000
+
+PROFESSIONAL SUMMARY
+
+Python Developer with knowledge of Python, Machine Learning, SQL, and Data Analysis.
+
+SKILLS
+
+Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask.
+
+EDUCATION
+
+Bachelor of Technology
+Computer Science
+2022
+
+EXPERIENCE
+
+Python Developer Intern
+ABC Technologies
+2023 - 2024
+
+Worked on Python automation, data cleaning, and machine learning projects.
+
+PROJECTS
+
+1. Employee Data Analysis
+2. Customer Churn Prediction
+3. Sales Dashboard

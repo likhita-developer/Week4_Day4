@@ -1,0 +1,9 @@
+﻿rank,candidate_name,average_llm_score,keyword_score,score_difference,consistency_status
+1,PRIYA SHARMA,70.0,50.0,0.0,Consistent
+2,VIKRAM RAO,62.5,50.0,5.0,Consistent
+3,SNEHA PATEL,60.0,30.0,0.0,Consistent
+4,JOHN SMITH,50.0,40.0,0.0,Consistent
+5,RAHUL KUMAR,40.0,30.0,0.0,Consistent
+6,MEERA SHARMA,30.0,20.0,0.0,Consistent
+7,ANJALI REDDY,15.0,10.0,0.0,Consistent
+8,ARJUN KUMAR,10.0,0.0,0.0,Consistent

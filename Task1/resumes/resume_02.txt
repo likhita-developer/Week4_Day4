@@ -1,0 +1,26 @@
+PRIYA SHARMA
+Data Analyst
+
+Email: priya@example.com
+
+PROFESSIONAL SUMMARY
+Data Analyst skilled in Python, SQL,
+Excel, Power BI, and data visualization.
+
+SKILLS
+Python, SQL, Excel, Power BI, Tableau,
+Pandas, NumPy.
+
+EDUCATION
+Bachelor of Science
+Statistics
+2023
+
+EXPERIENCE
+Data Analyst Intern
+XYZ Solutions
+2023 - 2024
+
+PROJECTS
+1. Sales Data Analysis
+2. Customer Segmentation

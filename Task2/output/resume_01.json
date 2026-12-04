@@ -1,0 +1,59 @@
+{
+    "candidate_name": "JOHN SMITH",
+    "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Machine Learning",
+        "Git",
+        "Flask"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "Bachelor of Technology Computer Science"
+    ],
+    "strengths": [
+        "Python automation",
+        "Data cleaning",
+        "Machine learning projects"
+    ],
+    "gaps": [
+        "Exact total years of professional experience not specified"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Python Developer with knowledge of Python, Machine Learning, SQL, and Data Analysis."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Python Developer with knowledge of Python, Machine Learning, SQL, and Data Analysis."
+        },
+        {
+            "skill": "Pandas",
+            "evidence": "Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask."
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask."
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask."
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Python Developer with knowledge of Python, Machine Learning, SQL, and Data Analysis."
+        },
+        {
+            "skill": "Git",
+            "evidence": "Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask."
+        },
+        {
+            "skill": "Flask",
+            "evidence": "Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Git, Flask."
+        }
+    ]
+}

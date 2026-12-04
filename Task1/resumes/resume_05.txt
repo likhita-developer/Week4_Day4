@@ -1,0 +1,28 @@
+ARJUN KUMAR
+Frontend Developer
+
+Email: arjun@example.com
+
+PROFESSIONAL SUMMARY
+
+Frontend Developer interested in building responsive and user-friendly web applications.
+
+SKILLS
+
+HTML, CSS, JavaScript, React, Bootstrap, Git.
+
+EDUCATION
+
+B.Sc Computer Science
+2022
+
+EXPERIENCE
+
+Frontend Developer Intern
+WebTech Solutions
+2023 - 2024
+
+PROJECTS
+
+1. Portfolio Website
+2. E-commerce Website

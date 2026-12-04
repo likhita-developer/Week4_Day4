@@ -1,0 +1,10 @@
+filename,characters,tokens,status
+resume_01.txt,538,132,Success
+resume_02.txt,371,102,Success
+resume_03.txt,373,98,Success
+resume_04.txt,401,94,Success
+resume_05.txt,380,94,Success
+resume_06.txt,411,96,Success
+resume_07.txt,426,110,Success
+resume_08.pdf,366,104,Success
+scanned.pdf,0,0,Error - No text found (empty or scanned PDF).

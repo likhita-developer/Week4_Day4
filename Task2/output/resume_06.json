@@ -1,0 +1,50 @@
+{
+    "candidate_name": "SNEHA PATEL",
+    "skills": [
+        "Excel",
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Python",
+        "Communication"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "MBA Business Analytics 2023"
+    ],
+    "strengths": [
+        "Knowledge of business reporting",
+        "Data analysis",
+        "Process improvement"
+    ],
+    "gaps": [
+        "Exact total years of professional experience not explicitly stated",
+        "Degree details beyond MBA Business Analytics 2023 are missing"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Excel",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        },
+        {
+            "skill": "Power BI",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        },
+        {
+            "skill": "Tableau",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        },
+        {
+            "skill": "Python",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        },
+        {
+            "skill": "Communication",
+            "evidence": "Excel, SQL, Power BI, Tableau, Python, Communication."
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+VIKRAM RAO
+Data Scientist
+
+Email: vikram@example.com
+
+PROFESSIONAL SUMMARY
+
+Data Scientist with knowledge of statistical analysis, machine learning, and predictive modeling.
+
+SKILLS
+
+Python, R, SQL, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn.
+
+EDUCATION
+
+M.Sc Data Science
+2023
+
+EXPERIENCE
+
+Data Science Intern
+Analytics Hub
+2023 - 2024
+
+PROJECTS
+
+1. Customer Churn Prediction
+2. Sales Forecasting
+3. Fraud Detection

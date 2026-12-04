@@ -1,0 +1,13 @@
+JOHN ANDERSON
+Senior Software Engineer
+
+Experience: 55 years
+Skills: Python, Java, SQL, AWS
+
+Education:
+Bachelor of Technology in Computer Science
+
+Strengths:
+Problem solving, teamwork, leadership
+
+Worked on multiple software development projects.

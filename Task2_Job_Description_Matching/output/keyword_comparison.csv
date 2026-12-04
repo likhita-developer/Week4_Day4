@@ -1,0 +1,17 @@
+﻿candidate_name,job_title,llm_average_score,keyword_score,score_difference
+JOHN SMITH,Python Developer,65.0,37.5,27.5
+JOHN SMITH,Data Analyst,50.0,40.0,10.0
+PRIYA SHARMA,Python Developer,35.0,25.0,10.0
+PRIYA SHARMA,Data Analyst,70.0,50.0,20.0
+RAHUL KUMAR,Python Developer,36.5,25.0,11.5
+RAHUL KUMAR,Data Analyst,40.0,30.0,10.0
+ANJALI REDDY,Python Developer,35.0,37.5,2.5
+ANJALI REDDY,Data Analyst,15.0,10.0,5.0
+ARJUN KUMAR,Python Developer,15.0,12.5,2.5
+ARJUN KUMAR,Data Analyst,10.0,0.0,10.0
+SNEHA PATEL,Python Developer,35.0,25.0,10.0
+SNEHA PATEL,Data Analyst,60.0,30.0,30.0
+VIKRAM RAO,Python Developer,35.0,25.0,10.0
+VIKRAM RAO,Data Analyst,62.5,50.0,12.5
+MEERA SHARMA,Python Developer,35.0,25.0,10.0
+MEERA SHARMA,Data Analyst,30.0,20.0,10.0

@@ -1,0 +1,47 @@
+{
+    "candidate_name": "ARJUN KUMAR",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Bootstrap",
+        "Git"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "B.Sc Computer Science"
+    ],
+    "strengths": [
+        "Interested in building responsive and user-friendly web applications"
+    ],
+    "gaps": [
+        "Total years of professional work experience is not explicitly quantified with exact durations beyond an internship"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "HTML",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        },
+        {
+            "skill": "CSS",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        },
+        {
+            "skill": "JavaScript",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        },
+        {
+            "skill": "React",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        },
+        {
+            "skill": "Bootstrap",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        },
+        {
+            "skill": "Git",
+            "evidence": "HTML, CSS, JavaScript, React, Bootstrap, Git."
+        }
+    ]
+}

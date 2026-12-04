@@ -1,0 +1,17 @@
+﻿candidate_name,resume_file,job_title,score_run_1,score_run_2,average_llm_score,score_difference,consistency_status
+JOHN SMITH,resume_01.json,Python Developer,65.0,65.0,65.0,0.0,Consistent
+JOHN SMITH,resume_01.json,Data Analyst,50.0,50.0,50.0,0.0,Consistent
+PRIYA SHARMA,resume_02.json,Python Developer,35.0,35.0,35.0,0.0,Consistent
+PRIYA SHARMA,resume_02.json,Data Analyst,70.0,70.0,70.0,0.0,Consistent
+RAHUL KUMAR,resume_03.json,Python Developer,38.0,35.0,36.5,3.0,Consistent
+RAHUL KUMAR,resume_03.json,Data Analyst,40.0,40.0,40.0,0.0,Consistent
+ANJALI REDDY,resume_04.json,Python Developer,35.0,35.0,35.0,0.0,Consistent
+ANJALI REDDY,resume_04.json,Data Analyst,15.0,15.0,15.0,0.0,Consistent
+ARJUN KUMAR,resume_05.json,Python Developer,15.0,15.0,15.0,0.0,Consistent
+ARJUN KUMAR,resume_05.json,Data Analyst,10.0,10.0,10.0,0.0,Consistent
+SNEHA PATEL,resume_06.json,Python Developer,35.0,35.0,35.0,0.0,Consistent
+SNEHA PATEL,resume_06.json,Data Analyst,60.0,60.0,60.0,0.0,Consistent
+VIKRAM RAO,resume_07.json,Python Developer,35.0,35.0,35.0,0.0,Consistent
+VIKRAM RAO,resume_07.json,Data Analyst,60.0,65.0,62.5,5.0,Consistent
+MEERA SHARMA,resume_08.json,Python Developer,35.0,35.0,35.0,0.0,Consistent
+MEERA SHARMA,resume_08.json,Data Analyst,30.0,30.0,30.0,0.0,Consistent

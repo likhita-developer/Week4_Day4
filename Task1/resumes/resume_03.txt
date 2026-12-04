@@ -1,0 +1,25 @@
+RAHUL KUMAR
+Machine Learning Engineer
+
+Email: rahul@example.com
+
+SUMMARY
+Machine Learning enthusiast with knowledge
+of Python, TensorFlow, and Scikit-learn.
+
+SKILLS
+Python, Machine Learning, Deep Learning,
+TensorFlow, SQL, NumPy.
+
+EDUCATION
+B.Tech Computer Science
+2022
+
+EXPERIENCE
+ML Intern
+Tech Solutions
+2023 - 2024
+
+PROJECTS
+1. House Price Prediction
+2. Image Classification

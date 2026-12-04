@@ -1,0 +1,28 @@
+SNEHA PATEL
+Business Analyst
+
+Email: sneha@example.com
+
+PROFESSIONAL SUMMARY
+
+Business Analyst with knowledge of business reporting, data analysis, and process improvement.
+
+SKILLS
+
+Excel, SQL, Power BI, Tableau, Python, Communication.
+
+EDUCATION
+
+MBA Business Analytics
+2023
+
+EXPERIENCE
+
+Business Analyst Intern
+Global Analytics
+2023 - 2024
+
+PROJECTS
+
+1. Business Performance Dashboard
+2. Customer Behavior Analysis

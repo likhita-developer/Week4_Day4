@@ -1,0 +1,55 @@
+{
+    "candidate_name": "RAHUL KUMAR",
+    "skills": [
+        "Python",
+        "TensorFlow",
+        "Scikit-learn",
+        "Machine Learning",
+        "Deep Learning",
+        "SQL",
+        "NumPy"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "B.Tech Computer Science"
+    ],
+    "strengths": [
+        "Knowledge of machine learning frameworks like TensorFlow and Scikit-learn",
+        "Experience with Python programming and data libraries like NumPy",
+        "Practical exposure through ML internship and projects"
+    ],
+    "gaps": [
+        "Total years of professional experience are not explicitly stated with complete duration calculation",
+        "Specific dates or months for the internship and graduation are incomplete beyond years"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "Machine Learning enthusiast with knowledge of Python, TensorFlow, and Scikit-learn."
+        },
+        {
+            "skill": "TensorFlow",
+            "evidence": "Machine Learning enthusiast with knowledge of Python, TensorFlow, and Scikit-learn."
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Machine Learning enthusiast with knowledge of Python, TensorFlow, and Scikit-learn."
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Python, Machine Learning, Deep Learning, TensorFlow, SQL, NumPy."
+        },
+        {
+            "skill": "Deep Learning",
+            "evidence": "Python, Machine Learning, Deep Learning, TensorFlow, SQL, NumPy."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Python, Machine Learning, Deep Learning, TensorFlow, SQL, NumPy."
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Python, Machine Learning, Deep Learning, TensorFlow, SQL, NumPy."
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "candidate_name": "MEERA SHARMA",
+    "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "NLP",
+        "SQL",
+        "Scikit-learn"
+    ],
+    "years_of_experience": null,
+    "education": [
+        "B.Tech Computer Science - 2023"
+    ],
+    "strengths": [
+        "Knowledge of Python, NLP and Deep Learning",
+        "Experience with machine learning through internship"
+    ],
+    "gaps": [
+        "Exact total years of experience not specified",
+        "Detailed descriptions for projects are missing"
+    ],
+    "skill_evidence": [
+        {
+            "skill": "Python",
+            "evidence": "AI and Machine Learning enthusiast with knowledge of Python, NLP and Deep Learning."
+        },
+        {
+            "skill": "TensorFlow",
+            "evidence": "Python, TensorFlow, PyTorch, NLP, SQL, Scikit-learn."
+        },
+        {
+            "skill": "PyTorch",
+            "evidence": "Python, TensorFlow, PyTorch, NLP, SQL, Scikit-learn."
+        },
+        {
+            "skill": "NLP",
+            "evidence": "AI and Machine Learning enthusiast with knowledge of Python, NLP and Deep Learning."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Python, TensorFlow, PyTorch, NLP, SQL, Scikit-learn."
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Python, TensorFlow, PyTorch, NLP, SQL, Scikit-learn."
+        }
+    ]
+}

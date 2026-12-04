@@ -1,0 +1,27 @@
+JOB TITLE: Python Developer
+
+ROLE:
+We are looking for an entry-level Python Developer.
+
+REQUIRED SKILLS:
+- Python
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- SQL
+- REST APIs
+- Git and GitHub
+- Debugging
+- Problem Solving
+
+RESPONSIBILITIES:
+- Develop and maintain Python applications.
+- Write clean and reusable code.
+- Work with databases and APIs.
+- Debug and test software applications.
+- Collaborate with development teams.
+
+EXPERIENCE:
+0–2 years.
+
+EDUCATION:
+Bachelor's degree in Computer Science or related field.

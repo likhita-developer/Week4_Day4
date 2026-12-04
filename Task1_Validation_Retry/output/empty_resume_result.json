@@ -1,0 +1,9 @@
+{
+    "status": "failed",
+    "resume_file": "empty_resume.txt",
+    "attempts": 3,
+    "errors": [
+        "Resume is empty. No information can be extracted."
+    ],
+    "message": "Resume validation failed after 3 attempts because the resume is empty."
+}
